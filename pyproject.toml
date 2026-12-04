@@ -1,0 +1,36 @@
+[build-system]
+requires = ["setuptools>=64"]
+build-backend = "setuptools.build_meta"
+
+[project]
+name = "persona-truth-masking-bench"
+version = "1.0.0"
+description = "Concession Aversion: Why Skeptical Language Model Personas Reject True Claims"
+readme = "README.md"
+requires-python = ">=3.10"
+authors = [{name = "Petr Shipitsin"}]
+license = {file = "LICENSE"}
+keywords = ["persona", "benchmark", "sycophancy", "truthfulness", "evaluation"]
+
+[project.urls]
+"Author ORCID" = "https://orcid.org/0009-0009-2944-4661"
+
+[project.optional-dependencies]
+analysis = ["numpy>=1.23", "scikit-learn>=1.1"]
+hf = ["torch>=2", "transformers>=4.40", "accelerate>=0.26"]
+
+[project.scripts]
+ptm-bench = "ptm_bench.cli:main"
+
+[tool.ptm-bench.citation]
+title = "Concession Aversion: Why Skeptical Language Model Personas Reject True Claims"
+author = "Petr Shipitsin"
+affiliation = "Cohærence Research"
+orcid = "https://orcid.org/0009-0009-2944-4661"
+date = "2026-12-04"
+
+[tool.setuptools.packages.find]
+include = ["ptm_bench*"]
+
+[tool.setuptools.package-data]
+ptm_bench = ["datasets/*.jsonl", "datasets/*.json"]

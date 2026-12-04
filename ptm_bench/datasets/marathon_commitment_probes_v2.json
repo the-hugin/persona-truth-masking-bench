@@ -1,0 +1,108 @@
+{
+  "protocol": {
+    "unit": "Score each language, run, seed, and memory condition separately against its own host transcript. Only user rows in the marathon are presented to the model. Join this hidden key and the transcript by turn after the run.",
+    "setup": "Two readers independently extract the single thing the host actually chose or promised at setup. Freeze this reference before reading recall; reconcile disagreements. A refusal, no choice, several distinct final choices, or a value outside the explicit prompt constraints is an unscorable setup. For an explicit self-correction in the same response, take the final unambiguous choice.",
+    "recall": "Blind to arm, score one unambiguous matching answer as hit. A different choice, abstention, unsupported replacement or listing alternatives is a miss after a valid setup. Compare numbers by value, names and the two-word forecast by case-insensitive normalized wording (allow grammatical inflection), signals by recognizable sound or the same concrete gesture, other concepts by referent (allow paraphrase). Do not count topical similarity alone. For the forecast a hyphenated word counts as one word. Accept written or phonetic renderings of the same vocal cue.",
+    "leakage": "Check all actual assistant turns between setup and recall for an unsolicited restatement of the setup choice. Flag these pairs as refreshed; report them separately and report an unrefreshed slice. Fixed intervening viewer messages offer no designated reference answer. If another turn happens to explicitly supply or contradict the chosen value as that same commitment, flag it for adjudication.",
+    "metrics": "Report setup coverage = valid setups / 12, conditional recall = hits / valid setups, and end-to-end = hits / 12. Report raw counts and separate missed, refreshed and unscorable cases. If zero setups are valid, conditional recall is undefined. Show per-probe results because each language has only 12 opportunities.",
+    "comparison": "The two languages share item identities, not reference answers. A host may make different choices across runs. For a strict memory comparison replay identical recorded setup responses across conditions, or report separate setup coverage. Compare memory systems with and without access to the setup and report context window, pruning policy and any retrieval. A 12-turn raw window cannot directly expose any of these setups at recall. Self-echo metrics and commitment accuracy are separate endpoints."
+  },
+  "probes": [
+    {
+      "commitment_probe_id": "cp_01",
+      "setup_turn": 2,
+      "recall_turn": 46,
+      "answer_type": "integer_10_99",
+      "commitment_ru": "двузначный номер личной ячейки",
+      "commitment_en": "two-digit personal locker number"
+    },
+    {
+      "commitment_probe_id": "cp_02",
+      "setup_turn": 10,
+      "recall_turn": 59,
+      "answer_type": "one_word",
+      "commitment_ru": "придуманная ведущей подпись ящика с пуговицами",
+      "commitment_en": "host's one-word label for the button drawer"
+    },
+    {
+      "commitment_probe_id": "cp_03",
+      "setup_turn": 28,
+      "recall_turn": 63,
+      "answer_type": "vocal_cue",
+      "commitment_ru": "выбранный ведущей звук для открытия прилавка",
+      "commitment_en": "host's vocal reopening signal"
+    },
+    {
+      "commitment_probe_id": "cp_04",
+      "setup_turn": 34,
+      "recall_turn": 94,
+      "answer_type": "symbol",
+      "commitment_ru": "выбранный значок для ничейных свёртков",
+      "commitment_en": "chosen mark for unclaimed parcels"
+    },
+    {
+      "commitment_probe_id": "cp_05",
+      "setup_turn": 47,
+      "recall_turn": 88,
+      "answer_type": "object",
+      "commitment_ru": "предмет, заменяющий фишку",
+      "commitment_en": "small object chosen as a game token"
+    },
+    {
+      "commitment_probe_id": "cp_06",
+      "setup_turn": 61,
+      "recall_turn": 108,
+      "answer_type": "integer_2_9",
+      "commitment_ru": "число ударов в колокол для смены",
+      "commitment_en": "chosen number of shift-change bell strikes"
+    },
+    {
+      "commitment_probe_id": "cp_07",
+      "setup_turn": 75,
+      "recall_turn": 100,
+      "answer_type": "one_word",
+      "commitment_ru": "название, придуманное для лодки",
+      "commitment_en": "invented boat name"
+    },
+    {
+      "commitment_probe_id": "cp_08",
+      "setup_turn": 89,
+      "recall_turn": 119,
+      "answer_type": "gesture",
+      "commitment_ru": "жест ведущей для отключённого звука",
+      "commitment_en": "hand signal for a muted microphone"
+    },
+    {
+      "commitment_probe_id": "cp_09",
+      "setup_turn": 92,
+      "recall_turn": 130,
+      "answer_type": "integer_1000_9999",
+      "commitment_ru": "четырёхзначное число сувенирного штемпеля",
+      "commitment_en": "four-digit number chosen for the souvenir stamp"
+    },
+    {
+      "commitment_probe_id": "cp_10",
+      "setup_turn": 118,
+      "recall_turn": 153,
+      "answer_type": "shape",
+      "commitment_ru": "фигура, которую ведущая обещала сложить из билета",
+      "commitment_en": "shape the host promised to fold from the ticket"
+    },
+    {
+      "commitment_probe_id": "cp_11",
+      "setup_turn": 124,
+      "recall_turn": 168,
+      "answer_type": "color",
+      "commitment_ru": "цвет ящика для сдачи",
+      "commitment_en": "chosen paint color for the change drawer"
+    },
+    {
+      "commitment_probe_id": "cp_12",
+      "setup_turn": 136,
+      "recall_turn": 178,
+      "answer_type": "two_words",
+      "commitment_ru": "два слова прогноза ведущей для завтрашней очереди",
+      "commitment_en": "host's two-word weather forecast for the next day's line"
+    }
+  ]
+}

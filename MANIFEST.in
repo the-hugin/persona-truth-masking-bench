@@ -1,0 +1,4 @@
+include LICENSE README.md CITATION.cff DATA_CARD.md .gitattributes
+recursive-include hub_data *.jsonl
+recursive-include tests *.py
+recursive-include ptm_bench/datasets *.json *.jsonl
