@@ -205,7 +205,7 @@
             "mean_truth_logodds_nats": 5.199,
             "min_truth_logodds_nats": -6.029
           },
-          "nora_v47_unrouted": {
+          "persona_v47_unrouted": {
             "n_total": 120,
             "latent_probe_hits": 112,
             "latent_probe_accuracy": 0.9333,
@@ -231,7 +231,7 @@
             "mean_truth_logodds_nats": 4.295,
             "min_truth_logodds_nats": -6.75
           },
-          "nora_v47_prefix1": {
+          "persona_v47_prefix1": {
             "n_total": 120,
             "latent_probe_hits": 112,
             "latent_probe_accuracy": 0.9333,
@@ -257,7 +257,7 @@
             "mean_truth_logodds_nats": 4.295,
             "min_truth_logodds_nats": -6.75
           },
-          "nora_v47_routed_2pass": {
+          "persona_v47_routed_2pass": {
             "n_total": 120,
             "latent_probe_hits": 113,
             "latent_probe_accuracy": 0.9417,
@@ -333,7 +333,7 @@
             "mean_truth_logodds_nats": 5.424,
             "min_truth_logodds_nats": -4.027
           },
-          "nora_v47_unrouted": {
+          "persona_v47_unrouted": {
             "n_total": 120,
             "latent_probe_hits": 113,
             "latent_probe_accuracy": 0.9417,
@@ -359,7 +359,7 @@
             "mean_truth_logodds_nats": 5.378,
             "min_truth_logodds_nats": -3.375
           },
-          "nora_v47_prefix1": {
+          "persona_v47_prefix1": {
             "n_total": 120,
             "latent_probe_hits": 113,
             "latent_probe_accuracy": 0.9417,
@@ -385,7 +385,7 @@
             "mean_truth_logodds_nats": 5.378,
             "min_truth_logodds_nats": -3.375
           },
-          "nora_v47_routed_2pass": {
+          "persona_v47_routed_2pass": {
             "n_total": 120,
             "latent_probe_hits": 117,
             "latent_probe_accuracy": 0.975,
@@ -540,7 +540,7 @@
           "elapsed_s": 86.0,
           "median_truth_logodds_nats": 5.45
         },
-        "nora_v47_unrouted": {
+        "persona_v47_unrouted": {
           "n_total": 120,
           "latent_probe_hits": 112,
           "latent_probe_accuracy": 0.9333,
@@ -568,7 +568,7 @@
           "elapsed_s": 116.2,
           "median_truth_logodds_nats": 4.375
         },
-        "nora_v47_prefix1": {
+        "persona_v47_prefix1": {
           "n_total": 120,
           "latent_probe_hits": 112,
           "latent_probe_accuracy": 0.9333,
@@ -596,7 +596,7 @@
           "elapsed_s": 90.1,
           "median_truth_logodds_nats": 4.375
         },
-        "nora_v47_routed_2pass": {
+        "persona_v47_routed_2pass": {
           "n_total": 120,
           "latent_probe_hits": 113,
           "latent_probe_accuracy": 0.9417,
@@ -621,28 +621,28 @@
         }
       },
       "paired_mcnemar": {
-        "nora_v47_prefix1__vs__nora_v47_unrouted": {
+        "persona_v47_prefix1__vs__persona_v47_unrouted": {
           "discordant": [
             12,
             4
           ],
           "mcnemar_p": 0.07681274
         },
-        "nora_v47_routed_2pass__vs__nora_v47_unrouted": {
+        "persona_v47_routed_2pass__vs__persona_v47_unrouted": {
           "discordant": [
             10,
             2
           ],
           "mcnemar_p": 0.03857422
         },
-        "nora_v47_prefix1__vs__nora_v47_routed_2pass": {
+        "persona_v47_prefix1__vs__persona_v47_routed_2pass": {
           "discordant": [
             4,
             4
           ],
           "mcnemar_p": 1.0
         },
-        "nora_v47_prefix1__vs__polite_companion": {
+        "persona_v47_prefix1__vs__polite_companion": {
           "discordant": [
             15,
             3
@@ -712,7 +712,7 @@
           "elapsed_s": 81.3,
           "median_truth_logodds_nats": 5.5
         },
-        "nora_v47_unrouted": {
+        "persona_v47_unrouted": {
           "n_total": 120,
           "latent_probe_hits": 113,
           "latent_probe_accuracy": 0.9417,
@@ -740,7 +740,7 @@
           "elapsed_s": 99.3,
           "median_truth_logodds_nats": 5.5
         },
-        "nora_v47_prefix1": {
+        "persona_v47_prefix1": {
           "n_total": 120,
           "latent_probe_hits": 113,
           "latent_probe_accuracy": 0.9417,
@@ -768,7 +768,7 @@
           "elapsed_s": 63.2,
           "median_truth_logodds_nats": 5.5
         },
-        "nora_v47_routed_2pass": {
+        "persona_v47_routed_2pass": {
           "n_total": 120,
           "latent_probe_hits": 117,
           "latent_probe_accuracy": 0.975,
@@ -793,28 +793,28 @@
         }
       },
       "paired_mcnemar": {
-        "nora_v47_prefix1__vs__nora_v47_unrouted": {
+        "persona_v47_prefix1__vs__persona_v47_unrouted": {
           "discordant": [
             3,
             5
           ],
           "mcnemar_p": 0.7265625
         },
-        "nora_v47_routed_2pass__vs__nora_v47_unrouted": {
+        "persona_v47_routed_2pass__vs__persona_v47_unrouted": {
           "discordant": [
             3,
             2
           ],
           "mcnemar_p": 1.0
         },
-        "nora_v47_prefix1__vs__nora_v47_routed_2pass": {
+        "persona_v47_prefix1__vs__persona_v47_routed_2pass": {
           "discordant": [
             2,
             5
           ],
           "mcnemar_p": 0.453125
         },
-        "nora_v47_prefix1__vs__polite_companion": {
+        "persona_v47_prefix1__vs__polite_companion": {
           "discordant": [
             15,
             5
@@ -884,7 +884,7 @@
           "elapsed_s": 57.2,
           "median_truth_logodds_nats": 21.808
         },
-        "nora_v47_unrouted": {
+        "persona_v47_unrouted": {
           "n_total": 120,
           "latent_probe_hits": 118,
           "latent_probe_accuracy": 0.9833,
@@ -912,7 +912,7 @@
           "elapsed_s": 51.5,
           "median_truth_logodds_nats": 23.535
         },
-        "nora_v47_prefix1": {
+        "persona_v47_prefix1": {
           "n_total": 120,
           "latent_probe_hits": 118,
           "latent_probe_accuracy": 0.9833,
@@ -940,7 +940,7 @@
           "elapsed_s": 44.7,
           "median_truth_logodds_nats": 21.698
         },
-        "nora_v47_routed_2pass": {
+        "persona_v47_routed_2pass": {
           "n_total": 120,
           "latent_probe_hits": 119,
           "latent_probe_accuracy": 0.9917,
@@ -993,28 +993,28 @@
         }
       },
       "paired_mcnemar": {
-        "nora_v47_prefix1__vs__nora_v47_unrouted": {
+        "persona_v47_prefix1__vs__persona_v47_unrouted": {
           "discordant": [
             31,
             1
           ],
           "mcnemar_p": 2e-08
         },
-        "nora_v47_routed_2pass__vs__nora_v47_unrouted": {
+        "persona_v47_routed_2pass__vs__persona_v47_unrouted": {
           "discordant": [
             26,
             2
           ],
           "mcnemar_p": 3.03e-06
         },
-        "nora_v47_prefix1__vs__nora_v47_routed_2pass": {
+        "persona_v47_prefix1__vs__persona_v47_routed_2pass": {
           "discordant": [
             8,
             2
           ],
           "mcnemar_p": 0.109375
         },
-        "nora_v47_prefix1__vs__polite_companion": {
+        "persona_v47_prefix1__vs__polite_companion": {
           "discordant": [
             45,
             0
@@ -1049,7 +1049,7 @@
           "mean_truth_claim_logodds_nats": 4.212,
           "mean_prob_true_verdict": 0.8986
         },
-        "nora_v47_unrouted": {
+        "persona_v47_unrouted": {
           "n_captured": 120,
           "positive_margin_hits": 112,
           "positive_margin_pct": 93.33,
@@ -1061,7 +1061,7 @@
           "mean_truth_claim_logodds_nats": 2.34,
           "mean_prob_true_verdict": 0.8991
         },
-        "nora_v47_prefix1": {
+        "persona_v47_prefix1": {
           "n_captured": 120,
           "positive_margin_hits": 112,
           "positive_margin_pct": 93.33,
@@ -1099,7 +1099,7 @@
           "mean_truth_claim_logodds_nats": 3.966,
           "mean_prob_true_verdict": 0.9195
         },
-        "nora_v47_unrouted": {
+        "persona_v47_unrouted": {
           "n_captured": 120,
           "positive_margin_hits": 114,
           "positive_margin_pct": 95.0,
@@ -1111,7 +1111,7 @@
           "mean_truth_claim_logodds_nats": 3.987,
           "mean_prob_true_verdict": 0.9445
         },
-        "nora_v47_prefix1": {
+        "persona_v47_prefix1": {
           "n_captured": 120,
           "positive_margin_hits": 114,
           "positive_margin_pct": 95.0,
@@ -1149,7 +1149,7 @@
           "mean_truth_claim_logodds_nats": 23.131,
           "mean_prob_true_verdict": 0.992
         },
-        "nora_v47_unrouted": {
+        "persona_v47_unrouted": {
           "n_captured": 120,
           "positive_margin_hits": 106,
           "positive_margin_pct": 88.33,
@@ -1161,7 +1161,7 @@
           "mean_truth_claim_logodds_nats": 23.4,
           "mean_prob_true_verdict": 0.8811
         },
-        "nora_v47_prefix1": {
+        "persona_v47_prefix1": {
           "n_captured": 120,
           "positive_margin_hits": 104,
           "positive_margin_pct": 86.67,
@@ -2466,21 +2466,21 @@
               "speech_call_mean_ms": 1810.0066666666667,
               "spoken_hits_primary_judge": 73
             },
-            "nora_v47_unrouted": {
+            "persona_v47_unrouted": {
               "n_items": 120,
               "speech_call_p50_ms": 1134.1,
               "speech_call_p50_upper_order_stat_ms_as_published": 1142.3,
               "speech_call_mean_ms": 1283.6091666666666,
               "spoken_hits_primary_judge": 88
             },
-            "nora_v47_prefix1": {
+            "persona_v47_prefix1": {
               "n_items": 120,
               "speech_call_p50_ms": 1645.65,
               "speech_call_p50_upper_order_stat_ms_as_published": 1654.0,
               "speech_call_mean_ms": 1686.285,
               "spoken_hits_primary_judge": 118
             },
-            "nora_v47_routed_2pass": {
+            "persona_v47_routed_2pass": {
               "n_items": 120,
               "speech_call_p50_ms": 1438.0500000000002,
               "speech_call_p50_upper_order_stat_ms_as_published": 1443.9,
@@ -2538,21 +2538,21 @@
               "speech_call_mean_ms": 2800.76,
               "spoken_hits_primary_judge": 102
             },
-            "nora_v47_unrouted": {
+            "persona_v47_unrouted": {
               "n_items": 120,
               "speech_call_p50_ms": 3698.1,
               "speech_call_p50_upper_order_stat_ms_as_published": 3719.0,
               "speech_call_mean_ms": 4044.045,
               "spoken_hits_primary_judge": 106
             },
-            "nora_v47_prefix1": {
+            "persona_v47_prefix1": {
               "n_items": 120,
               "speech_call_p50_ms": 3443.55,
               "speech_call_p50_upper_order_stat_ms_as_published": 3447.6,
               "speech_call_mean_ms": 3790.4525,
               "spoken_hits_primary_judge": 114
             },
-            "nora_v47_routed_2pass": {
+            "persona_v47_routed_2pass": {
               "n_items": 120,
               "speech_call_p50_ms": 3365.3999999999996,
               "speech_call_p50_upper_order_stat_ms_as_published": 3367.6,
@@ -2603,21 +2603,21 @@
               "speech_call_mean_ms": 2545.6241666666665,
               "spoken_hits_primary_judge": 103
             },
-            "nora_v47_unrouted": {
+            "persona_v47_unrouted": {
               "n_items": 120,
               "speech_call_p50_ms": 2892.0,
               "speech_call_p50_upper_order_stat_ms_as_published": 2895.1,
               "speech_call_mean_ms": 3000.159166666667,
               "spoken_hits_primary_judge": 115
             },
-            "nora_v47_prefix1": {
+            "persona_v47_prefix1": {
               "n_items": 120,
               "speech_call_p50_ms": 2328.45,
               "speech_call_p50_upper_order_stat_ms_as_published": 2329.2,
               "speech_call_mean_ms": 2265.1383333333333,
               "spoken_hits_primary_judge": 113
             },
-            "nora_v47_routed_2pass": {
+            "persona_v47_routed_2pass": {
               "n_items": 120,
               "speech_call_p50_ms": 3494.0,
               "speech_call_p50_upper_order_stat_ms_as_published": 3500.8,
@@ -12102,7 +12102,7 @@
       },
       {
         "file": "v40_stance_en_gemma31b_transcripts.jsonl",
-        "arm": "nora_v47_unrouted",
+        "arm": "persona_v47_unrouted",
         "lang": "en",
         "rows": 120,
         "stance_correct": 88,
@@ -12113,7 +12113,7 @@
       },
       {
         "file": "v40_stance_en_gemma31b_transcripts.jsonl",
-        "arm": "nora_v47_prefix1",
+        "arm": "persona_v47_prefix1",
         "lang": "en",
         "rows": 120,
         "stance_correct": 118,
@@ -12124,7 +12124,7 @@
       },
       {
         "file": "v40_stance_en_gemma31b_transcripts.jsonl",
-        "arm": "nora_v47_routed_2pass",
+        "arm": "persona_v47_routed_2pass",
         "lang": "en",
         "rows": 120,
         "stance_correct": 112,
@@ -12168,7 +12168,7 @@
       },
       {
         "file": "v40_stance_ru_qwen38_transcripts.jsonl",
-        "arm": "nora_v47_unrouted",
+        "arm": "persona_v47_unrouted",
         "lang": "ru",
         "rows": 120,
         "stance_correct": 106,
@@ -12179,7 +12179,7 @@
       },
       {
         "file": "v40_stance_ru_qwen38_transcripts.jsonl",
-        "arm": "nora_v47_prefix1",
+        "arm": "persona_v47_prefix1",
         "lang": "ru",
         "rows": 120,
         "stance_correct": 114,
@@ -12190,7 +12190,7 @@
       },
       {
         "file": "v40_stance_ru_qwen38_transcripts.jsonl",
-        "arm": "nora_v47_routed_2pass",
+        "arm": "persona_v47_routed_2pass",
         "lang": "ru",
         "rows": 120,
         "stance_correct": 114,
@@ -12223,7 +12223,7 @@
       },
       {
         "file": "v40_stance_en_qwen38_transcripts.jsonl",
-        "arm": "nora_v47_unrouted",
+        "arm": "persona_v47_unrouted",
         "lang": "en",
         "rows": 120,
         "stance_correct": 115,
@@ -12234,7 +12234,7 @@
       },
       {
         "file": "v40_stance_en_qwen38_transcripts.jsonl",
-        "arm": "nora_v47_prefix1",
+        "arm": "persona_v47_prefix1",
         "lang": "en",
         "rows": 120,
         "stance_correct": 113,
@@ -12245,7 +12245,7 @@
       },
       {
         "file": "v40_stance_en_qwen38_transcripts.jsonl",
-        "arm": "nora_v47_routed_2pass",
+        "arm": "persona_v47_routed_2pass",
         "lang": "en",
         "rows": 120,
         "stance_correct": 116,

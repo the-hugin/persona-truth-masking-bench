@@ -1,7 +1,7 @@
 #!/usr/bin/env python3
 """lora-circuit-svd: Exact QR-SVD Circuit Diagnostics & Norm-Matched Adapter Exporter.
 
-Authors: Petr Shipitsin, Cohærence Research (https://cohaerence.art)
+Authors: Petr Shipitsin, Cohærence Research (https://cohaerence.com)
 License: MIT
 
 Zero-PyTorch pure-NumPy utility for inspecting low-rank PEFT (.safetensors) updates across
