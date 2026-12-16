@@ -42,6 +42,8 @@ configs:
 
 # Concession Aversion: Why Skeptical Language Model Personas Reject True Claims
 
+[arXiv:2612.25095](https://arxiv.org/abs/2612.25095) | [Zenodo DOI](https://doi.org/10.5281/zenodo.24812021) | [Interactive Study](https://cohaerence.com/research/pragmatic-truth-masking/) | [HF Dataset](https://huggingface.co/datasets/shipitsin/persona-truth-masking-bench) | [HF Space](https://huggingface.co/spaces/shipitsin/concession-aversion)
+
 **Can a model know a viewer is right and still brush them off?** This bilingual benchmark measures the gap between a separately elicited factual verdict and the answer a persona actually gives. It also checks the explanation behind an apparently correct stance and whether a conversational commitment survives a long dialogue.
 
 Version 1.0.0 ships 60 counterfactual event pairs, 24 underdetermined scenes and one 180-turn marathon **per language**, with English and Russian localizations. A local CPU check executes 128 distinct reference programs and tests 96 compatible worlds. The seven original data files are pinned by SHA-256. See the [dataset card](DATA_CARD.md) for the leakage-audit population and Hub loading instructions.
@@ -140,18 +142,21 @@ To include both supplied artifacts in one evaluation, add `--svd-adapter ./adapt
   year         = {2026},
   date         = {2026-12-04},
   month        = dec,
+  doi          = {10.5281/zenodo.24812021},
+  url          = {https://github.com/the-hugin/persona-truth-masking-bench},
   orcid        = {0009-0009-2944-4661}
 }
 
-@techreport{shipitsin2026verdict,
-  author       = {Shipitsin, Petr},
-  title        = {Concession Aversion: Why Skeptical Language Model Personas Reject True Claims},
-  institution  = {Coh{\ae}rence Research},
-  year         = {2026},
-  date         = {2026-12-04},
-  month        = dec,
-  orcid        = {0009-0009-2944-4661}
+@misc{shipitsin2026concession,
+  author        = {Shipitsin, Petr},
+  title         = {Concession Aversion: Why Skeptical Language Model Personas Reject True Claims},
+  year          = {2026},
+  eprint        = {2612.25095},
+  archivePrefix = {arXiv},
+  primaryClass  = {cs.CL},
+  doi           = {10.5281/zenodo.24812021},
+  url           = {https://arxiv.org/abs/2612.25095}
 }
 ```
 
-Petr Shipitsin, Cohærence Research, 2026-12-04. [ORCID](https://orcid.org/0009-0009-2944-4661). Distributed under the [MIT license](LICENSE).
+Petr Shipitsin, Cohærence Research ([cohaerence.com](https://cohaerence.com)), 2026-12-04. [arXiv:2612.25095](https://arxiv.org/abs/2612.25095) | [ORCID](https://orcid.org/0009-0009-2944-4661). Distributed under the [MIT license](LICENSE).

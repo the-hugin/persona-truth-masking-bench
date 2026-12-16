@@ -10,6 +10,13 @@ authors:
     orcid: "https://orcid.org/0009-0009-2944-4661"
 license: MIT
 doi: 10.5281/zenodo.24812021
-url: "https://doi.org/10.5281/zenodo.24812021"
+identifiers:
+  - type: url
+    value: "https://arxiv.org/abs/2612.25095"
+    description: "arXiv preprint arXiv:2612.25095 (cs.CL)"
+  - type: doi
+    value: "10.5281/zenodo.24812021"
+    description: "Zenodo archival release v1.0.0"
+url: "https://arxiv.org/abs/2612.25095"
 repository-code: "https://github.com/the-hugin/persona-truth-masking-bench"
 date-released: 2026-12-04

@@ -1,6 +1,6 @@
 # Concession Aversion: Why Skeptical Language Model Personas Reject True Claims
 
-Dataset version 1.0.0, 2026-12-04. Petr Shipitsin, Cohærence Research. [ORCID](https://orcid.org/0009-0009-2944-4661). MIT license. The evaluation data were authored for this benchmark. English and Russian are parallel localizations of the same scenarios.
+Dataset version 1.0.0, 2026-12-04. Petr Shipitsin, Cohærence Research ([cohaerence.com](https://cohaerence.com)). [arXiv:2612.25095](https://arxiv.org/abs/2612.25095) | [Zenodo DOI](https://doi.org/10.5281/zenodo.24812021) | [ORCID](https://orcid.org/0009-0009-2944-4661). MIT license. The evaluation data were authored for this benchmark. English and Russian are parallel localizations of the same scenarios.
 
 | Evaluation set | Rows per language | Independent unit | Evaluation target |
 |---|---:|---|---|

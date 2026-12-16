@@ -2,7 +2,7 @@
 
 **Exact QR-SVD diagnostics and Frobenius-norm-matched LoRA controls**
 
-Companion to *Concession Aversion: Why Skeptical Language Model Personas Reject True Claims*, Petr Shipitsin and Cohærence Research, technical report v4.1 (2026). [Paper](../../paper_en.pdf) · [Verified metrics](../../verified_metrics_ledger.json)
+Companion to *Concession Aversion: Why Skeptical Language Model Personas Reject True Claims*, Petr Shipitsin and Cohærence Research, technical report v4.1 (2026). [arXiv:2612.25095](https://arxiv.org/abs/2612.25095) | [Paper PDF](../paper/Concession_Aversion_v4.1_Shipitsin_2026.pdf) | [Verified metrics](../verified_metrics_ledger.json)
 
 ## What the tool computes
 
